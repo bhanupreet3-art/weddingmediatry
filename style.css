@@ -1478,7 +1478,7 @@ img, video {
   }
 }
 
-.click-story-stage.animating .story-still {
+.click-story-stage.animating.no-video-fallback .story-still {
   animation: storyMotion 2.4s ease-in-out infinite alternate;
 }
 

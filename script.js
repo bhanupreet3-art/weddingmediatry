@@ -678,12 +678,16 @@ function initClickStories() {
       videoEl.addEventListener("error", () => {
         videoErrored = true;
         stage.classList.remove("has-video");
+        stage.classList.add("no-video-fallback");
+        if (statusLabel) statusLabel.textContent = "Motion active";
       });
     }
 
     function playMotion() {
       stage.classList.add("animating");
+      stage.classList.remove("no-video-fallback");
       if (videoSrc && videoEl && !videoErrored) {
+        if (statusLabel) statusLabel.textContent = "Loading...";
         if (!videoEl.getAttribute("src")) {
           videoEl.src = encodeURI(videoSrc);
           videoEl.load();
@@ -701,6 +705,7 @@ function initClickStories() {
               if (statusLabel) statusLabel.textContent = "Playing";
             }).catch(() => {
               stage.classList.remove("has-video");
+              stage.classList.add("no-video-fallback");
               if (statusLabel) statusLabel.textContent = "Motion active";
             });
           });
@@ -709,6 +714,7 @@ function initClickStories() {
           if (statusLabel) statusLabel.textContent = "Playing";
         }
       } else {
+        stage.classList.add("no-video-fallback");
         if (statusLabel) statusLabel.textContent = "Motion active";
       }
     }
