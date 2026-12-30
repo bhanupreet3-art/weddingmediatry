@@ -150,8 +150,8 @@
       <div class="split-story-layout">
         <div class="split-media-pane">
           <div class="story-media-box click-story-stage sagan-video-stage" id="sagan-story-stage" data-poster="before sagan.png" data-video="sagan.mp4">
-            <img src="before sagan.png" alt="Sagan and Engagement" class="story-still" />
-            <video class="story-video" src="sagan.mp4" poster="before sagan.png" muted loop playsinline webkit-playsinline preload="metadata"></video>
+            <img src="before sagan.png" decoding="async" fetchpriority="high" alt="Sagan and Engagement" class="story-still" />
+            <video class="story-video" poster="before sagan.png" muted loop playsinline webkit-playsinline preload="none"></video>
           </div>
           <div class="media-action-bar">
             <button type="button" class="pill-btn small-pill solid-pill" data-toggle-anim data-bind="ev_sagan_btn">Click to engage the couple forever together</button>
@@ -181,8 +181,8 @@
       <div class="split-story-layout reverse-split">
         <div class="split-media-pane">
           <div class="story-media-box scratch-stage" data-before="before mehendi.png" data-after="after mehendi.png">
-            <img src="before mehendi.png" alt="Before Mehndi" class="layer-before" />
-            <img src="after mehendi.png" alt="Mehndi applied" class="layer-after" />
+            <img src="before mehendi.png" loading="lazy" decoding="async" alt="Before Mehndi" class="layer-before" />
+            <img src="after mehendi.png" loading="lazy" decoding="async" alt="Mehndi applied" class="layer-after" />
             <canvas class="scratch-canvas" aria-label="Scratch to apply Mehndi"></canvas>
           </div>
           <div class="media-action-bar">
@@ -213,8 +213,8 @@
       <div class="split-story-layout">
         <div class="split-media-pane">
           <div class="story-media-box toggle-reveal-stage" id="gharoli-reveal-stage">
-            <img src="before gharoli.png" alt="Before Ladies Sangeet and Gharoli" class="full-reveal-before" />
-            <img src="after gharoli.png" alt="After Ladies Sangeet and Gharoli" class="full-reveal-after" />
+            <img src="before gharoli.png" loading="lazy" decoding="async" alt="Before Ladies Sangeet and Gharoli" class="full-reveal-before" />
+            <img src="after gharoli.png" loading="lazy" decoding="async" alt="After Ladies Sangeet and Gharoli" class="full-reveal-after" />
             <div class="gharoli-lit-glow" id="gharoli-lit-glow" aria-hidden="true"><span class="diya-flame-core"></span></div>
           </div>
           <div class="media-action-bar">
@@ -246,8 +246,8 @@
       <div class="split-story-layout reverse-split">
         <div class="split-media-pane">
           <div class="story-media-box scratch-stage" data-before="before haldi.png" data-after="after haldi.png">
-            <img src="before haldi.png" alt="Before Haldi and Vatna" class="layer-before" />
-            <img src="after haldi.png" alt="Haldi and Vatna revealed" class="layer-after" />
+            <img src="before haldi.png" loading="lazy" decoding="async" alt="Before Haldi and Vatna" class="layer-before" />
+            <img src="after haldi.png" loading="lazy" decoding="async" alt="Haldi and Vatna revealed" class="layer-after" />
             <canvas class="scratch-canvas" aria-label="Scratch to apply Haldi and Vatna"></canvas>
           </div>
           <div class="media-action-bar">
@@ -278,8 +278,8 @@
       <div class="split-story-layout">
         <div class="split-media-pane">
           <div class="story-media-box sehra-story-stage" id="sehra-drop-zone">
-            <img src="before sehrabandi.png" alt="Before Sehrabandi" class="sehra-before-photo" id="sehra-before-photo" />
-            <img src="after sehrabandi.png" alt="After Sehrabandi" class="sehra-after-photo" id="sehra-after-photo" />
+            <img src="before sehrabandi.png" loading="lazy" decoding="async" alt="Before Sehrabandi" class="sehra-before-photo" id="sehra-before-photo" />
+            <img src="after sehrabandi.png" loading="lazy" decoding="async" alt="After Sehrabandi" class="sehra-after-photo" id="sehra-after-photo" />
             <div class="sehra-drop-zone-ring" id="sehra-drop-ring" aria-hidden="true">
               <span>Place Sehra Here</span>
             </div>
@@ -287,7 +287,7 @@
 
           <div class="media-action-bar sehra-inline-tray">
             <img
-              src="sehra.png"
+              src="sehra.png" loading="lazy" decoding="async"
               alt="Drag sehra onto turban"
               id="draggable-sehra"
               class="draggable-sehra"
@@ -321,8 +321,8 @@
       <div class="split-story-layout reverse-split">
         <div class="split-media-pane">
           <div class="story-media-box click-story-stage" data-poster="baraat.png" data-video="baraat.mp4">
-            <img src="baraat.png" alt="Baraat celebration" class="story-still" />
-            <video class="story-video" src="baraat.mp4" poster="baraat.png" muted loop playsinline webkit-playsinline preload="metadata"></video>
+            <img src="baraat.png" loading="lazy" decoding="async" alt="Baraat celebration" class="story-still" />
+            <video class="story-video" poster="baraat.png" muted loop playsinline webkit-playsinline preload="none"></video>
           </div>
           <div class="media-action-bar">
             <button type="button" class="pill-btn small-pill solid-pill" data-toggle-anim data-bind="ev_baraat_btn">Click to make people dance</button>
@@ -352,8 +352,8 @@
       <div class="split-story-layout">
         <div class="split-media-pane">
           <div class="story-media-box click-story-stage" data-poster="anandkaraj.png" data-video="anandkaraj.mp4">
-            <img src="anandkaraj.png" alt="Anand Karaj ceremony" class="story-still" />
-            <video class="story-video" src="anandkaraj.mp4" poster="anandkaraj.png" muted loop playsinline webkit-playsinline preload="metadata"></video>
+            <img src="anandkaraj.png" loading="lazy" decoding="async" alt="Anand Karaj ceremony" class="story-still" />
+            <video class="story-video" poster="anandkaraj.png" muted loop playsinline webkit-playsinline preload="none"></video>
           </div>
           <div class="media-action-bar">
             <button type="button" class="pill-btn small-pill solid-pill" data-toggle-anim data-bind="ev_anandkaraj_btn">Click to witness &amp; celebrate</button>
@@ -383,8 +383,8 @@
       <div class="split-story-layout reverse-split">
         <div class="split-media-pane">
           <div class="story-media-box click-story-stage reception-video-stage" id="reception-story-stage" data-poster="reception.png" data-video="reception.mp4">
-            <img src="reception.png" alt="Reception celebration" class="story-still" />
-            <video class="story-video" src="reception.mp4" poster="reception.png" muted loop playsinline webkit-playsinline preload="metadata"></video>
+            <img src="reception.png" loading="lazy" decoding="async" alt="Reception celebration" class="story-still" />
+            <video class="story-video" poster="reception.png" muted loop playsinline webkit-playsinline preload="none"></video>
           </div>
           <div class="media-action-bar">
             <button type="button" class="pill-btn small-pill solid-pill" data-toggle-anim data-bind="ev_reception_btn">Click to make people dance</button>
@@ -507,7 +507,7 @@
             <h3 class="box-title" data-bind="box_shagun_title">Scan QR</h3>
             <p class="box-copy" data-bind="box_shagun_copy">Scan below to send shagun.</p>
             <div class="qr-frame">
-              <img src="shagun qr.png" alt="Shagun QR" id="shagun-qr-img" />
+              <img src="shagun qr.png" loading="lazy" decoding="async" alt="Shagun QR" id="shagun-qr-img" />
               <div id="qr-placeholder" class="qr-empty">
                 <span>QR Slot</span>
                 <small>Add <code>shagun qr.png</code></small>

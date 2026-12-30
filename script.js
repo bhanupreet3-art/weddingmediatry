@@ -545,8 +545,10 @@ function initScratch() {
   });
 }
 initScratch();
+let scratchResizeTimer = null;
 window.addEventListener("resize", () => {
-  initScratch();
+  clearTimeout(scratchResizeTimer);
+  scratchResizeTimer = setTimeout(initScratch, 260);
 }, { passive: true });
 
 // Sehrabandi: Drag sehra.png over top of turban -> blink to after sehrabandi.png
@@ -664,9 +666,8 @@ function initClickStories() {
       videoEl.setAttribute("playsinline", "");
       videoEl.setAttribute("webkit-playsinline", "");
 
-      if (!videoEl.getAttribute("src")) {
-        videoEl.src = encodeURI(videoSrc);
-      }
+      // Lazy-load: do not assign src until user taps to play (keeps 100% original video quality)
+      videoEl.preload = "none";
 
       videoEl.addEventListener("playing", () => {
         videoErrored = false;
@@ -683,6 +684,10 @@ function initClickStories() {
     function playMotion() {
       stage.classList.add("animating");
       if (videoSrc && videoEl && !videoErrored) {
+        if (!videoEl.getAttribute("src")) {
+          videoEl.src = encodeURI(videoSrc);
+          videoEl.load();
+        }
         videoEl.muted = true;
         const playPromise = videoEl.play();
         if (playPromise && typeof playPromise.then === "function") {
